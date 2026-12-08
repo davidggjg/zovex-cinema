@@ -1,5 +1,5 @@
 {
-  "name": "Zovex Cinema",
+  "name": "Series and Movies",
   "site": {
     "installCommand": "npm install",
     "buildCommand": "npm run build",
